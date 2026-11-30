@@ -30,3 +30,13 @@ mobile-app/.dart_tool/
 mobile-app/build/
 mobile-app/.flutter-plugins
 mobile-app/.flutter-plugins-dependencies
+# Moi truong ao Python & Thu vien
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node & Bien moi truong
+node_modules/
+.env
+backend-api/uploads/*
