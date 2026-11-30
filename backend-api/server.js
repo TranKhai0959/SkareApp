@@ -6,6 +6,8 @@ require('dotenv').config();
 const pool = require('./config/db');
 const authRoutes = require('./routes/authRoutes');
 const productRoutes = require('./routes/productRoutes');
+const aiRoutes = require('./routes/aiRoutes');
+const orderRoutes = require('./routes/orderRoutes');
 
 const app = express();
 const PORT = process.env.PORT || 1911;
@@ -32,6 +34,8 @@ app.get('/', async (req, res) => {
 // Routes
 app.use('/api/auth', authRoutes);
 app.use('/api/products', productRoutes);
+app.use('/api/ai', aiRoutes);
+app.use('/api/orders', orderRoutes);
 
 // Khởi động server
 app.listen(PORT, () => {
